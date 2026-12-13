@@ -1,6 +1,6 @@
 # Team Task Manager
 
-A full-stack Team Task Manager for the assignment brief. Users can sign up, log in, create projects, add team members, assign tasks, update task status, and view dashboard metrics with overdue work.
+A full-stack team task manager. Users can sign up, log in, create projects, add team members, assign tasks, update task status, and view dashboard metrics with overdue work.
 
 ## Features
 
@@ -79,10 +79,3 @@ The first signup is automatically promoted to `ADMIN`.
    ```
 
 5. Deploy. Railway uses `npm start`, which runs `prisma migrate deploy` before starting the server.
-
-## Submission Checklist
-
-- Live URL: https://team-task-manager-production-7dd5.up.railway.app/
-- GitHub repo: https://github.com/allaboutaryan/team-task-manager
-- README: included
-- Demo video: https://drive.google.com/file/d/1wYwtj4O7XDm9SGRE1UsEY2BE_XoMQP7r/view?usp=sharing
